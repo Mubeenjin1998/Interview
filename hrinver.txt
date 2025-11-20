@@ -1,0 +1,2 @@
+I have worked mostly on stable monolithic projects, and now I feel ready to learn and work with newer, modern technologies. I want to grow in areas like microservices, Kubernetes, Docker, Redis, RabbitMQ, and strong CI/CD processes. so that's why I want to swich another company.
+node .\javascript.js
